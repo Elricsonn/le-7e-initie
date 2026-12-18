@@ -4,7 +4,7 @@ Présentation du roman *Le 7e initié* d'Elricsonn (thriller ésotérique).
 
 - **En ligne** : https://elricsonn.github.io/le-7e-initie/ (GitHub Pages, directement depuis la branche `main` ; le fichier `.nojekyll` est nécessaire).
 - **Lecture libre sur Wattpad** : https://www.wattpad.com/story/416735873 (tome 1 en français ; l'anglais est à https://www.wattpad.com/story/416974230)
-- **Fiche Amazon** : https://www.amazon.fr/dp/B0D4SVQXR3 (édition Kindle ; c'est aussi elle que vise le lien d'avis)
+- **Fiche Amazon** : https://www.amazon.fr/dp/B0D4SVQXR3 (édition Kindle). Le lien d'avis vise l'édition brochée (B0D3Y9DV12), choix de Pascal du 18/12/2026 : ne pas le « corriger ».
 
 Deux pages statiques, sans étape de fabrication :
 
