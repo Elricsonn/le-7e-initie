@@ -193,36 +193,31 @@ section { padding: var(--sp-8) var(--sp-5); }
 .mo-a5 { grid-area: 3 / 3 / 4 / 6; }
 .mo-a2 { grid-area: 1 / 7 / 4 / 8; }
 .mo-a8 { grid-area: 1 / 9 / 4 / 10; }
-.mo-a6 { grid-area: 5 / 1 / 6 / 4; }
-.mo-a7 { grid-area: 7 / 1 / 8 / 4; }
-.mo-a4 { grid-area: 5 / 5 / 8 / 6; }
+.mo-a6 { grid-area: 5 / 1 / 8 / 4; }
+.mo-a7 { grid-area: 5 / 5 / 8 / 8; }
 
-.mo-c1 { grid-area: 5 / 7 / 6 / 8; background: var(--or); }
-.mo-c2 { grid-area: 5 / 9 / 6 / 10; background: var(--or-profond); }
-.mo-c3 { grid-area: 7 / 7 / 8 / 10; background: var(--fond-panneau); border: 1px solid var(--or-ombre); }
+.mo-c1 { grid-area: 5 / 9 / 6 / 10; background: var(--or); }
+.mo-c2 { grid-area: 7 / 9 / 8 / 10; background: var(--or-profond); }
 
 /* Sous 860 px la composition de bureau ne tient plus : neuf colonnes sur un
    écran de 390 px donneraient des cases de 30 px. On repart de deux colonnes
    et on libère les proportions. */
 @media (max-width: 860px) {
+  /* Deux colonnes inégales, sans colonne de séparation : les cases se rangent
+     dans l'ordre de la page. La case de gauche donne la hauteur de la rangée,
+     celle de droite s'y ajuste. */
   .mondrian {
-    grid-template-columns: 1.15fr 8px 1fr;
+    grid-template-columns: 1.15fr 1fr;
     grid-template-rows: none;
-    grid-auto-rows: minmax(120px, auto);
+    grid-auto-rows: auto;
     aspect-ratio: auto;
-    gap: 8px 0;
+    gap: 8px;
   }
-  .mondrian > * { grid-area: auto !important; }
-  .mo-a1 { grid-column: 1 / 2; grid-row: span 2; }
-  .mo-a3 { grid-column: 3 / 4; }
-  .mo-a5 { grid-column: 3 / 4; }
-  .mo-a2 { grid-column: 1 / 2; grid-row: span 2; }
-  .mo-a8 { grid-column: 3 / 4; grid-row: span 2; }
-  .mo-a6 { grid-column: 1 / 4; }
-  .mo-a7 { grid-column: 1 / 2; }
-  .mo-a4 { grid-column: 3 / 4; grid-row: span 2; }
-  .mo-c1 { grid-column: 1 / 2; }
-  .mo-c2, .mo-c3 { display: none; }
+  .mondrian > * { grid-area: auto; }
+  .mo-a1, .mo-a8 { aspect-ratio: 3 / 4; }
+  .mo-a3 { aspect-ratio: 4 / 3; }
+  .mo-a6, .mo-a7 { grid-column: 1 / -1; aspect-ratio: 4 / 3; }
+  .mo-c2 { display: none; }
 }
 
 @media (prefers-reduced-motion: reduce) {
