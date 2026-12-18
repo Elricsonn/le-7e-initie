@@ -267,5 +267,5 @@ section { padding: var(--sp-8) var(--sp-5); }
   .visionneuse-suiv { right: var(--sp-3); }
 }
 
-/* Deux boutons sous l'accroche : lire (Wattpad) d'abord, acheter (Amazon) ensuite. */
+/* Deux boutons sous l'accroche, à égalité : lire (Wattpad) à gauche, acheter (Amazon) à droite. */
 .hero-actions { display: flex; flex-wrap: wrap; gap: var(--sp-4); justify-content: center; }
