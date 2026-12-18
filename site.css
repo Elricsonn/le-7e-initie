@@ -266,3 +266,6 @@ section { padding: var(--sp-8) var(--sp-5); }
   .visionneuse-prec { left: var(--sp-3); }
   .visionneuse-suiv { right: var(--sp-3); }
 }
+
+/* Deux boutons sous l'accroche : lire (Wattpad) d'abord, acheter (Amazon) ensuite. */
+.hero-actions { display: flex; flex-wrap: wrap; gap: var(--sp-4); justify-content: center; }
