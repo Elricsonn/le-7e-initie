@@ -269,3 +269,12 @@ section { padding: var(--sp-8) var(--sp-5); }
 
 /* Deux boutons sous l'accroche, à égalité : lire (Wattpad) à gauche, acheter (Amazon) à droite. */
 .hero-actions { display: flex; flex-wrap: wrap; gap: var(--sp-4); justify-content: center; }
+
+/* Trois entrées au menu depuis le lien de langue : sur écran étroit, le titre
+   passe au-dessus et le menu se range sur une seule ligne, centré. */
+@media (max-width: 600px) {
+  .entete-inner { flex-direction: column; gap: var(--sp-1); }
+  .entete .logo { font-size: 1rem; white-space: nowrap; }
+  .entete .nav { gap: var(--sp-5); justify-content: center; flex-wrap: nowrap; }
+  .entete .nav a { font-size: 0.72rem; letter-spacing: 0.12em; white-space: nowrap; }
+}

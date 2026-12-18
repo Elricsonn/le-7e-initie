@@ -6,18 +6,15 @@ Présentation du roman *Le 7e initié* d'Elricsonn (thriller ésotérique).
 - **Lecture libre sur Wattpad** : https://www.wattpad.com/story/416735873 (tome 1 en français ; l'anglais est à https://www.wattpad.com/story/416974230)
 - **Fiche Amazon** : https://www.amazon.fr/dp/B0D4SVQXR3 (édition Kindle). Le lien d'avis vise l'édition brochée (B0D3Y9DV12), choix de Pascal du 18/12/2026 : ne pas le « corriger ».
 
-Deux pages statiques, sans étape de fabrication :
+Trois pages statiques, sans étape de fabrication :
 
 | Fichier | Rôle |
 |---|---|
 | `index.html` | le roman : accroche, résumé, liens d'achat |
+| `en.html` | la page en anglais (« The 7th Initiate ») : résumé repris tel quel de Wattpad, liens vers l'histoire anglaise ; le reste est traduit de `index.html` |
 | `galerie.html` | l'ouvrage en images, avec une visionneuse au clavier |
 | `ds/` | feuille de style commune à plusieurs sites d'Elricsonn |
 | `site.css` | ce qui est propre à ce site |
 | `assets/` | couverture, icône, et `galerie/` (sept images JPEG) |
 
 Les blocs marqués `reveal` apparaissent au défilement ; sans JavaScript, ils restent visibles (règle `noscript` dans l'en-tête de `index.html`).
-
-## Points laissés ouverts (18 décembre 2026)
-
-- Pas de version anglaise de la page.
